@@ -32,19 +32,19 @@ export function About() {
           <div className="space-y-4">
             <span className="font-label-caps text-secondary text-sm tracking-widest uppercase">About Me</span>
             <p className="font-body-lg text-base text-on-surface leading-relaxed">
-              I’m a Software Engineer passionate about building scalable and user-focused web and mobile applications. I work mainly with <strong>React, React Native, Node.js</strong>, and modern full-stack technologies to create clean, efficient, and maintainable software solutions.
+              I’m a Software Engineer currently working as an <strong>Associate Frontend Engineer at E.K. Solutions</strong>. I enjoy building scalable, user-friendly web and mobile applications using <strong>React, Next.js, React Native, and Node.js</strong>. I’m passionate about writing clean, maintainable code and solving real-world problems through technology.
             </p>
           </div>
 
           <div className="space-y-4">
             <p className="text-on-surface text-base leading-relaxed">
-              I enjoy solving real-world problems through code and continuously improving my skills in software engineering, backend systems, and application architecture. Alongside development, I actively explore <strong>AI, Data, </strong>and <strong>Machine Learning</strong> with a strong interest in building intelligent and impactful products.
+              Beyond software development, I’m continuously exploring <strong>AI, Data, and Machine Learning</strong>, with a strong interest in building innovative and impactful solutions.
             </p>
           </div>
 
           <div className="grid grid-cols-2 gap-8 pt-4">
             <div>
-              <h4 className="text-primary font-bold text-3xl">1+</h4>
+              <h4 className="text-primary font-bold text-3xl">1.5+</h4>
               <p className="text-outline text-xs uppercase tracking-widest mt-1">Years of Experience</p>
             </div>
             <div>

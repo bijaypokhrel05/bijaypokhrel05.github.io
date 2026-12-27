@@ -1,8 +1,4 @@
-import { useTheme } from '../../context/ThemeContext';
-
 export function Header() {
-  const { theme, toggleTheme } = useTheme();
-
   return (
     <header className="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-full max-w-[1200px] px-4">
       <div className="glass-nav rounded-full px-6 py-3 flex items-center justify-between shadow-2xl">
@@ -28,15 +24,6 @@ export function Header() {
           >
             Resume
           </a>
-          <button
-            onClick={toggleTheme}
-            className="p-2 flex items-center justify-center hover:text-secondary transition-all"
-            aria-label="Toggle theme"
-          >
-            <span className="material-symbols-outlined text-[20px]">
-              {theme === 'dark' ? 'light_mode' : 'dark_mode'}
-            </span>
-          </button>
         </div>
       </div>
     </header>

@@ -18,16 +18,28 @@ export function Skills() {
               <span className="font-code-sm text-[10px] text-outline">React</span>
             </div>
             <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '50ms' }}>
+              <span className="material-symbols-outlined text-primary text-3xl">web</span>
+              <span className="font-code-sm text-[10px] text-outline">Next.js</span>
+            </div>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '100ms' }}>
               <span className="material-symbols-outlined text-primary text-3xl">smartphone</span>
               <span className="font-code-sm text-[10px] text-outline">React Native</span>
             </div>
-            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '100ms' }}>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '150ms' }}>
               <span className="material-symbols-outlined text-secondary text-3xl">javascript</span>
               <span className="font-code-sm text-[10px] text-outline">JS</span>
             </div>
-            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '150ms' }}>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '200ms' }}>
               <span className="material-symbols-outlined text-primary text-3xl">code</span>
               <span className="font-code-sm text-[10px] text-outline">TS</span>
+            </div>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '250ms' }}>
+              <span className="material-symbols-outlined text-secondary text-3xl">html</span>
+              <span className="font-code-sm text-[10px] text-outline">HTML/CSS</span>
+            </div>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '300ms' }}>
+              <span className="material-symbols-outlined text-primary text-3xl">format_paint</span>
+              <span className="font-code-sm text-[10px] text-outline">Tailwind</span>
             </div>
           </div>
         </div>
@@ -47,16 +59,32 @@ export function Skills() {
               <span className="font-code-sm text-[10px] text-outline">PostgreSQL</span>
             </div>
             <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '100ms' }}>
+              <span className="material-symbols-outlined text-secondary text-3xl">table_view</span>
+              <span className="font-code-sm text-[10px] text-outline">SQLite</span>
+            </div>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '150ms' }}>
               <span className="material-symbols-outlined text-primary text-3xl">cloud</span>
               <span className="font-code-sm text-[10px] text-outline">Supabase</span>
             </div>
-            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '150ms' }}>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '200ms' }}>
               <span className="material-symbols-outlined text-secondary text-3xl">terminal</span>
               <span className="font-code-sm text-[10px] text-outline">Python</span>
             </div>
-            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '200ms' }}>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '250ms' }}>
               <span className="material-symbols-outlined text-primary text-3xl">hub</span>
               <span className="font-code-sm text-[10px] text-outline">Kafka</span>
+            </div>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '300ms' }}>
+              <span className="material-symbols-outlined text-secondary text-3xl">memory</span>
+              <span className="font-code-sm text-[10px] text-outline">Redis</span>
+            </div>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '350ms' }}>
+              <span className="material-symbols-outlined text-primary text-3xl">swap_horiz</span>
+              <span className="font-code-sm text-[10px] text-outline">WebSocket</span>
+            </div>
+            <div className="flex flex-col items-center gap-2 group-hover:scale-110 transition-transform duration-500" style={{ transitionDelay: '400ms' }}>
+              <span className="material-symbols-outlined text-secondary text-3xl">key</span>
+              <span className="font-code-sm text-[10px] text-outline">JWT</span>
             </div>
           </div>
         </div>
@@ -70,10 +98,6 @@ export function Skills() {
             <div className="flex flex-col items-center gap-2">
               <span className="material-symbols-outlined text-secondary text-3xl">box</span>
               <span className="font-code-sm text-[10px] text-outline">Docker</span>
-            </div>
-            <div className="flex flex-col items-center gap-2">
-              <span className="material-symbols-outlined text-primary text-3xl">memory</span>
-              <span className="font-code-sm text-[10px] text-outline">Redis</span>
             </div>
             <div className="flex flex-col items-center gap-2">
               <span className="material-symbols-outlined text-secondary text-3xl">gite</span>
